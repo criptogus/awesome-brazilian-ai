@@ -1,0 +1,37 @@
+name: Atualizar catálogo
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 12 * * 2'
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: ia-brasil
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Atualizar e conferir dados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          python3 sync.py
+          python3 sync.py --check
+          python3 -m unittest
+          if git diff --quiet -- README.md catalog.json; then exit 0; fi
+          if git ls-remote --exit-code --heads origin refs/heads/catalog-update >/dev/null; then
+            echo 'Revise a branch catalog-update existente e exclua-a após a revisão.' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          git switch -c catalog-update
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md catalog.json
+          git commit -m 'Sincronizar catálogo público do IA Brasil'
+          git push origin HEAD:refs/heads/catalog-update
+          echo "https://github.com/$GITHUB_REPOSITORY/compare/main...catalog-update?expand=1" >> "$GITHUB_STEP_SUMMARY"
+          gh pr create --base main --head catalog-update --title 'Revisar mudanças do IA Brasil' --body 'Confira fontes, licenças e remoções. Exclua a branch após a revisão.' || echo 'Abra a revisão pelo link acima.' >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,322 @@
+[
+  {
+    "slug": "hand-talk",
+    "name": "Hand Talk",
+    "category": "Acessibilidade",
+    "about": "Usa inteligência artificial e personagens virtuais para traduzir conteúdos digitais para línguas de sinais, incluindo Libras.",
+    "url": "https://www.handtalk.me/br/",
+    "source": "https://www.handtalk.me/br/blog/hand-talk-acessibilidade/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/hand-talk"
+  },
+  {
+    "slug": "agentes-chat",
+    "name": "agentes.chat",
+    "category": "Agentes",
+    "about": "Espaço de trabalho que reúne pessoas e agentes de IA em canais e mensagens diretas. A equipe pode hospedar o sistema na própria infraestrutura.",
+    "url": "https://github.com/agentes-chat/agentes-chat",
+    "source": "https://agentes.chat/",
+    "license": "AGPL-3.0",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/agentes-chat"
+  },
+  {
+    "slug": "crewai",
+    "name": "CrewAI",
+    "category": "Agentes",
+    "about": "Framework para montar equipes de agentes de IA com papéis, tarefas e delegação. Fundado pelo brasileiro João Moura.",
+    "url": "https://github.com/crewAIInc/crewAI",
+    "source": "https://www.bloomberglinea.com.br/startups/startup-brasileira-crewai-capta-r-100-mi-em-dez-meses-e-atrai-ibm-e-sam-altman/",
+    "license": "MIT",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/crewai"
+  },
+  {
+    "slug": "deco-studio",
+    "name": "Deco Studio",
+    "category": "Agentes",
+    "about": "Plataforma de código aberto para conectar agentes de IA a ferramentas via MCP, hospedar agentes e acompanhar o custo de uso.",
+    "url": "https://github.com/decocms/studio",
+    "source": "https://exame.com/negocios/a-substituta-o-que-faz-a-deco-cx-a-startup-carioca-vencedora-do-web-summit-rio-2024",
+    "license": "MIT",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/deco-studio"
+  },
+  {
+    "slug": "dougbot",
+    "name": "DougBot",
+    "category": "Agentes",
+    "about": "Espaço de trabalho de código aberto em que pessoas e agentes de IA conversam por canais, dividem tarefas e acompanham o trabalho da equipe.",
+    "url": "https://github.com/DougBotAPP/DougBot",
+    "source": "https://dougbot.app/",
+    "license": "AGPL-3.0",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/dougbot"
+  },
+  {
+    "slug": "empresa-ia",
+    "name": "Empresa.ia",
+    "category": "Agentes",
+    "about": "Equipe de agentes de IA para operações no WhatsApp. Os agentes recebem mensagens de voz, imagens e textos e podem consultar ferramentas da empresa.",
+    "url": "https://github.com/saraivabr/empresa-ia",
+    "source": "https://github.com/saraivabr/empresa-ia#readme",
+    "license": "MIT",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/empresa-ia"
+  },
+  {
+    "slug": "langflow",
+    "name": "Langflow",
+    "category": "Agentes",
+    "about": "Editor visual de fluxos com modelos de linguagem, ferramentas e agentes. O projeto nasceu em Minas Gerais.",
+    "url": "https://github.com/langflow-ai/langflow",
+    "source": "https://www.langflow.org/",
+    "license": "MIT",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/langflow"
+  },
+  {
+    "slug": "super-agent-skill",
+    "name": "Super Agent Skill",
+    "category": "Agentes",
+    "about": "Catálogo de habilidades para agentes de IA com testes que ajudam a avaliar cada opção antes de instalar.",
+    "url": "https://superagentskill.com/",
+    "source": "https://zeroagency.ai/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/super-agent-skill"
+  },
+  {
+    "slug": "tucano",
+    "name": "Tucano",
+    "category": "Agentes",
+    "about": "Aplicativo para coordenar agentes de IA em canais no computador. Um agente pode escrever código e outro revisar o trabalho antes da aprovação humana.",
+    "url": "https://github.com/eduwxyz/tucano",
+    "source": "https://github.com/eduwxyz/tucano",
+    "license": "Apache-2.0",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/tucano"
+  },
+  {
+    "slug": "solix",
+    "name": "Solix",
+    "category": "Agronegócio",
+    "about": "Robô agrícola que usa IA para reconhecer alvos no campo e realizar aplicações localizadas em lavouras.",
+    "url": "https://www.solinftec.com/pt-br/",
+    "source": "https://www.solinftec.com/pt-br/solinftec-anuncia-os-primeiros-resultados-obtidos-com-o-seu-robo-solix-em-lavouras-e-canaviais-brasileiros/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/solix"
+  },
+  {
+    "slug": "blip",
+    "name": "Blip",
+    "category": "Atendimento",
+    "about": "Plataforma de IA conversacional para atender clientes em canais de mensagem e transferir conversas para uma equipe.",
+    "url": "https://www.blip.ai/",
+    "source": "https://www.blip.ai/quem-somos/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/blip"
+  },
+  {
+    "slug": "braia",
+    "name": "BRaia",
+    "category": "Atendimento",
+    "about": "Atende clientes no WhatsApp 24h para pequenos negócios: responde dúvidas, envia catálogo, anota pedidos e passa para um humano quando precisa. Roda no servidor do próprio cliente.",
+    "url": "https://braia.ia.br/",
+    "source": "https://braia.ia.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/braia"
+  },
+  {
+    "slug": "khal",
+    "name": "KHAL",
+    "category": "Atendimento",
+    "about": "Plataforma empresarial de experiência do cliente que reúne agentes de IA para automatizar operações de atendimento, vendas e retenção em canais como voz, WhatsApp, e-mail e chat.",
+    "url": "https://khal.ai/pt-br",
+    "source": "https://khal.ai/pt-br/termos",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/khal"
+  },
+  {
+    "slug": "zenvia",
+    "name": "Zenvia Customer Cloud",
+    "category": "Atendimento",
+    "about": "Reúne canais de comunicação, automação e inteligência artificial para organizar jornadas de atendimento e vendas.",
+    "url": "https://zenvia.com/",
+    "source": "https://zenvia.com/sobre/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/zenvia"
+  },
+  {
+    "slug": "jus-ia",
+    "name": "Jus IA",
+    "category": "Jurídico",
+    "about": "Assistente para pesquisa jurídica no Brasil. Ajuda a formular consultas e localizar referências para revisão profissional.",
+    "url": "https://ia.jusbrasil.com.br/",
+    "source": "https://ia.jusbrasil.com.br/estudo",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/jus-ia"
+  },
+  {
+    "slug": "legalnlp",
+    "name": "LegalNLP",
+    "category": "Jurídico",
+    "about": "Biblioteca de processamento de linguagem natural com modelos e exemplos voltados a textos jurídicos brasileiros.",
+    "url": "https://github.com/felipemaiapolo/legalnlp",
+    "source": "https://github.com/felipemaiapolo/legalnlp#readme",
+    "license": "MIT",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/legalnlp"
+  },
+  {
+    "slug": "sofia",
+    "name": "SofIA",
+    "category": "Jurídico",
+    "about": "Usa IA para analisar demandas jurídicas e regulatórias, organizar informações e apoiar a elaboração de respostas.",
+    "url": "https://neuralmind.ai/sofia",
+    "source": "https://neuralmind.ai/cases/ans",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/sofia"
+  },
+  {
+    "slug": "bertimbau",
+    "name": "BERTimbau",
+    "category": "Linguagem",
+    "about": "Modelos BERT treinados em português para tarefas como classificação de texto e identificação de entidades.",
+    "url": "https://github.com/neuralmind-ai/portuguese-bert",
+    "source": "https://huggingface.co/neuralmind/bert-base-portuguese-cased",
+    "license": "MIT",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/bertimbau"
+  },
+  {
+    "slug": "braia-4b-e-12b-modelos-abertos",
+    "name": "BRaia 4B e 12B (modelos abertos)",
+    "category": "Linguagem",
+    "about": "Modelos de linguagem abertos treinados em português do Brasil para atendimento e uso de ferramentas, que rodam no próprio computador (Ollama/llama.cpp), sem enviar dados para fora.",
+    "url": "https://braia.ia.br/modelo",
+    "source": "https://braia.ia.br/modelo",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/braia-4b-e-12b-modelos-abertos"
+  },
+  {
+    "slug": "maritaca",
+    "name": "Maritaca AI",
+    "category": "Linguagem",
+    "about": "Desenvolve modelos de linguagem com foco em português e no contexto brasileiro, disponíveis por chat e API.",
+    "url": "https://www.maritaca.ai/",
+    "source": "https://www.maritaca.ai/about/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/maritaca"
+  },
+  {
+    "slug": "uirapuru-u2",
+    "name": "Uirapuru U2",
+    "category": "Linguagem",
+    "about": "O Uirapuru U2 é um modelo de linguagem especializado em engenharia de software, desenvolvido para compreender instruções em português brasileiro, corrigir bugs e implementar funcionalidades de forma autônoma.",
+    "url": "https://synastria.dev/",
+    "source": "https://synastria.dev/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/uirapuru-u2"
+  },
+  {
+    "slug": "aihoo-a-melhor-plataforma-de-geo",
+    "name": "Aihoo! A Melhor Plataforma de GEO",
+    "category": "Marketing",
+    "about": "Marcas e e-commerces somem das respostas do ChatGPT, Gemini e Google. O Aihoo mede as menções em IAs, encontra as lacunas e otimiza o site para SEO e GEO, para a marca aparecer em até 24 horas.",
+    "url": "https://aihoo.app/",
+    "source": "https://aihoo.app/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/aihoo-a-melhor-plataforma-de-geo"
+  },
+  {
+    "slug": "pilea-compass",
+    "name": "Pilea Compass",
+    "category": "Marketing",
+    "about": "IA conversacional que analisa dados de campanhas com criadores de conteúdo e sugere ações para marcas que querem aumentar vendas ou melhorar o retorno do investimento.",
+    "url": "https://www.pilealabs.com/",
+    "source": "https://youpix.com.br/pilea-labs-lanca-ia-que-sugere-planos-de-acao-pra-marcas-que-vendem-com-creators/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/pilea-compass"
+  },
+  {
+    "slug": "consultaria",
+    "name": "Consultaria",
+    "category": "Outra",
+    "about": "A partir da integração (conexão) da fonte de dados da empresa, a IA responde às perguntas feitas pelo usuàrio,sempre apresentando diagnóstico e plano de ação, como um verdadeiro consultor ou gestor experiente.",
+    "url": "https://consultaria.com.br/",
+    "source": "https://consultaria.com.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/consultaria"
+  },
+  {
+    "slug": "cortex",
+    "name": "Cortex",
+    "category": "Produtividade",
+    "about": "Conecta documentos, reuniões, e-mails e conversas para responder a perguntas sobre o conhecimento da empresa.",
+    "url": "https://www.sambatech.com.br/cortex",
+    "source": "https://www.sambatech.com.br/cortex",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/cortex"
+  },
+  {
+    "slug": "open-notebook",
+    "name": "Open Notebook",
+    "category": "Produtividade",
+    "about": "Alternativa de código aberto ao NotebookLM para pesquisar documentos, gerar podcasts e organizar conhecimento, com hospedagem própria.",
+    "url": "https://github.com/lfnovo/open-notebook",
+    "source": "https://github.com/lfnovo",
+    "license": "MIT",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/open-notebook"
+  },
+  {
+    "slug": "folhai",
+    "name": "FolhAI",
+    "category": "Recursos Humanos",
+    "about": "Serviço de folha de pagamento da Sólides. A IA processa e audita a folha, especialistas analisam as exceções e a empresa cliente aprova o fechamento.",
+    "url": "https://solides.com.br/lp/folhai/",
+    "source": "https://exame.com/negocios/a-caminho-de-r-1-bilhao-solides-lanca-ferramenta-de-ia-para-entregar-folha-de-pagamento-pronta/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/folhai"
+  },
+  {
+    "slug": "fatu",
+    "name": "Fatu",
+    "category": "Saúde",
+    "about": "Os agentes de IA do Fatu ajudam hospitais a evitar glosas no SUS. Conferem documentos, apontam pendências e preenchem as contas. A equipe do hospital revisa e aprova cada envio.",
+    "url": "https://fatu.app/",
+    "source": "https://fatu.app/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/fatu"
+  },
+  {
+    "slug": "liquid",
+    "name": "Liquid Cybersecurity",
+    "category": "Segurança",
+    "about": "Revisões de segurança com IA para aplicativos, código e agentes. O relatório organiza os pontos que exigem atenção e sugere prioridades para a equipe.",
+    "url": "https://liquidplatform.org/",
+    "source": "https://liquidplatform.org/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/liquid"
+  },
+  {
+    "slug": "kodzonia",
+    "name": "Kodzonia",
+    "category": "Tecnologia",
+    "about": "Orquestra agentes de IA para executar tarefas complexas de engenharia de software e operações corporativas, com autonomia controlada, governança, auditoria e supervisão humana.",
+    "url": "https://kodzonia.com/",
+    "source": "https://kodzonia.com/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/kodzonia"
+  },
+  {
+    "slug": "mexerica",
+    "name": "Mexerica",
+    "category": "Tecnologia",
+    "about": "Pessoas comuns querem usar agentes de IA no dia a dia, mas travam em setups técnicos. O Mexerica reúne um time de bots em um único chat para executar tarefas, pesquisas e rotinas sem complicação.",
+    "url": "https://www.mexerica.app/",
+    "source": "https://www.mexerica.app/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/mexerica"
+  },
+  {
+    "slug": "caccao",
+    "name": "Caccao",
+    "category": "Vendas",
+    "about": "A Caccao combina IA e dados do CRM para ajudar equipes de vendas B2B a escolher quais empresas abordar, qualificar oportunidades e planejar o contato.",
+    "url": "https://caccao.ai/pt",
+    "source": "https://exame.com/insight/ex-warren-captam-r-3-milhoes-com-domo-vc-para-colocar-ia-na-operacao-de-vendas-de-empresas/p/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/caccao"
+  }
+]
