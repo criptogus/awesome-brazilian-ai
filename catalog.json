@@ -10,6 +10,16 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/hand-talk"
   },
   {
+    "slug": "rybena",
+    "name": "Rybená",
+    "category": "Acessibilidade",
+    "about": "Recurso para sites que traduz textos para Libras com avatar 3D e lê o conteúdo com voz neural.",
+    "url": "https://rybena.com.br/",
+    "source": "https://rybena.com.br/sobre/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/rybena"
+  },
+  {
     "slug": "agentes-chat",
     "name": "agentes.chat",
     "category": "Agentes",
@@ -90,6 +100,26 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/tucano"
   },
   {
+    "slug": "bemagro",
+    "name": "BemAgro",
+    "category": "Agronegócio",
+    "about": "Analisa imagens de drones e satélites com IA para mapear falhas de plantio, plantas daninhas e linhas de colheita.",
+    "url": "https://www.bemagro.com/",
+    "source": "https://exame.com/revista-exame/ia-tipo-exportacao/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/bemagro"
+  },
+  {
+    "slug": "cromai",
+    "name": "Cromai",
+    "category": "Agronegócio",
+    "about": "Usa visão computacional e IA para localizar plantas daninhas e medir impurezas em lavouras de cana e grãos.",
+    "url": "https://www.cromai.com/",
+    "source": "https://www.cromai.com/a-cromai/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/cromai"
+  },
+  {
     "slug": "solix",
     "name": "Solix",
     "category": "Agronegócio",
@@ -98,6 +128,16 @@
     "source": "https://www.solinftec.com/pt-br/solinftec-anuncia-os-primeiros-resultados-obtidos-com-o-seu-robo-solix-em-lavouras-e-canaviais-brasileiros/",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/solix"
+  },
+  {
+    "slug": "traive",
+    "name": "Traive",
+    "category": "Agronegócio",
+    "about": "Usa IA e dados do campo para avaliar o risco de crédito de quem financia a produção agrícola.",
+    "url": "https://traive.com.br/",
+    "source": "https://forbes.com.br/forbes-tech/2026/01/elite-da-ia-brasileira-veja-as-10-startups-prontas-para-captacoes-de-ate-us-100-milhoes-em-2026",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/traive"
   },
   {
     "slug": "blip",
@@ -120,6 +160,16 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/braia"
   },
   {
+    "slug": "can-ai-help",
+    "name": "Can AI Help",
+    "category": "Atendimento",
+    "about": "O cliente reclama no grupo do WhatsApp e o dono só descobre tarde. O agente lê os grupos escolhidos, avisa da reclamação e mostra quem prometeu, o quê e até quando. Também responde conversas individuais.",
+    "url": "https://canaihelp.ai/pt/",
+    "source": "https://canaihelp.ai/pt/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/can-ai-help"
+  },
+  {
     "slug": "khal",
     "name": "KHAL",
     "category": "Atendimento",
@@ -140,6 +190,76 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/zenvia"
   },
   {
+    "slug": "beconfident",
+    "name": "BeConfident",
+    "category": "Educação",
+    "about": "Mentores de IA para praticar conversação em inglês, com exercícios adaptados aos objetivos de cada pessoa.",
+    "url": "https://beconfident.app/",
+    "source": "https://exame.com/revista-exame/ia-tipo-exportacao/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/beconfident"
+  },
+  {
+    "slug": "letrus",
+    "name": "Letrus",
+    "category": "Educação",
+    "about": "Programa que une IA e pedagogia para desenvolver leitura e escrita em redes de ensino, com áreas para alunos e professores.",
+    "url": "https://www.letrus.com/",
+    "source": "https://www.projetodraft.com/como-melhorar-a-escrita-dos-alunos-a-letrus-une-ia-e-pedagogia-para-ajudar-professores-a-agilizar-a-devolutiva-de-redacoes/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/letrus"
+  },
+  {
+    "slug": "teachy",
+    "name": "Teachy",
+    "category": "Educação",
+    "about": "Plataforma de IA para professores criarem planos de aula, questões e atividades, com ferramentas de correção e gestão escolar.",
+    "url": "https://teachy.com.br/",
+    "source": "https://teachy.com.br/pt-BR/sobre",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/teachy"
+  },
+  {
+    "slug": "jota",
+    "name": "Jota",
+    "category": "Finanças",
+    "about": "Agente financeiro no WhatsApp que reúne contas bancárias, faz pagamentos e emite cobranças para pessoas e empresas.",
+    "url": "https://jota.ai/",
+    "source": "https://exame.com/tecnologia/jota-capta-r-150-milhoes-em-rodada-liderada-pela-haun-ventures/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/jota"
+  },
+  {
+    "slug": "magie",
+    "name": "Magie",
+    "category": "Finanças",
+    "about": "Infraestrutura de agentes financeiros para bancos, fintechs e varejistas oferecerem Pix e Open Finance em conversas no WhatsApp.",
+    "url": "https://magie.com.br/",
+    "source": "https://magie.com.br/sobre",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/magie"
+  },
+  {
+    "slug": "neofin",
+    "name": "Neofin",
+    "category": "Finanças",
+    "about": "Sistema de cobrança com régua automatizada, agente de IA que negocia pelo WhatsApp e score preditivo de crédito.",
+    "url": "https://www.neofin.com.br/",
+    "source": "https://exame.com/revista-exame/ia-tipo-exportacao/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/neofin"
+  },
+  {
+    "slug": "enter",
+    "name": "Enter",
+    "category": "Jurídico",
+    "about": "Agentes de IA para departamentos jurídicos que cuidam de grandes volumes de processos cíveis e trabalhistas.",
+    "url": "https://getenter.ai/",
+    "source": "https://getenter.ai/sobre-nos",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/enter"
+  },
+  {
     "slug": "jus-ia",
     "name": "Jus IA",
     "category": "Jurídico",
@@ -148,6 +268,16 @@
     "source": "https://ia.jusbrasil.com.br/estudo",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/jus-ia"
+  },
+  {
+    "slug": "jux",
+    "name": "Jux",
+    "category": "Jurídico",
+    "about": "Agente de IA da Aurum integrado ao Astrea para escritórios de advocacia: pesquisa jurisprudência e apoia a criação, edição e revisão de peças jurídicas, com contexto do caso.",
+    "url": "https://www.aurum.com.br/astrea/inteligencia-artificial/",
+    "source": "https://www.aurum.com.br/astrea/inteligencia-artificial/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/jux"
   },
   {
     "slug": "legalnlp",
@@ -170,6 +300,16 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/sofia"
   },
   {
+    "slug": "amazonia-ia",
+    "name": "Amazônia IA",
+    "category": "Linguagem",
+    "about": "Assistente de IA em português criado para apoiar estudos e trabalho, com conhecimento da cultura brasileira.",
+    "url": "https://amazoniaia.com.br/",
+    "source": "https://canaltech.com.br/inteligencia-artificial/gaia-amazonia-e-mais-5-ias-generativas-brasileiras/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/amazonia-ia"
+  },
+  {
     "slug": "bertimbau",
     "name": "BERTimbau",
     "category": "Linguagem",
@@ -188,6 +328,16 @@
     "source": "https://braia.ia.br/modelo",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/braia-4b-e-12b-modelos-abertos"
+  },
+  {
+    "slug": "gaia",
+    "name": "GAIA",
+    "category": "Linguagem",
+    "about": "Modelo de linguagem para português do Brasil. Parte do Gemma 3, do Google, e recebeu treinamento adicional em português.",
+    "url": "https://huggingface.co/CEIA-UFG/Gemma-3-Gaia-PT-BR-4b-it",
+    "source": "https://forbes.com.br/forbes-tech/2025/06/gaia-conheca-o-modelo-de-ia-desenvolvido-por-pesquisadores-brasileiros",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/gaia"
   },
   {
     "slug": "maritaca",
@@ -211,13 +361,33 @@
   },
   {
     "slug": "aihoo-a-melhor-plataforma-de-geo",
-    "name": "Aihoo! A Melhor Plataforma de GEO",
+    "name": "Aihoo",
     "category": "Marketing",
     "about": "Marcas e e-commerces somem das respostas do ChatGPT, Gemini e Google. O Aihoo mede as menções em IAs, encontra as lacunas e otimiza o site para SEO e GEO, para a marca aparecer em até 24 horas.",
     "url": "https://aihoo.app/",
     "source": "https://aihoo.app/",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/aihoo-a-melhor-plataforma-de-geo"
+  },
+  {
+    "slug": "ari",
+    "name": "Ari",
+    "category": "Marketing",
+    "about": "IA brasileira para deixar o Instagram mais forte: legenda, hashtag, ideia de post e análise do perfil, com 1 análise grátis por dia e perguntas anônimas para o Story. Feita para quem posta sozinho, em português simples.",
+    "url": "https://ariapp.com.br/",
+    "source": "https://ariapp.com.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/ari"
+  },
+  {
+    "slug": "le-find",
+    "name": "LE.FIND",
+    "category": "Marketing",
+    "about": "Criadores pagam mensalidade para cortar vídeos longos. O LE.FIND faz cortes automáticos, legendas e tela dividida no próprio computador, sem upload e sem mensalidade. Plano gratuito para Windows, Mac e Linux.",
+    "url": "https://lefindapp.com/",
+    "source": "https://lefindapp.com/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/le-find"
   },
   {
     "slug": "pilea-compass",
@@ -240,6 +410,36 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/consultaria"
   },
   {
+    "slug": "logcomex",
+    "name": "Logcomex",
+    "category": "Outra",
+    "about": "Agentes de IA com dados de comércio exterior para prospecção, compras, mercado e logística.",
+    "url": "https://logcomex.com/",
+    "source": "https://logcomex.com/sobre",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/logcomex"
+  },
+  {
+    "slug": "tractian",
+    "name": "Tractian",
+    "category": "Outra",
+    "about": "Combina sensores e IA para prever falhas em máquinas industriais e reduzir paradas não planejadas.",
+    "url": "https://tractian.com/",
+    "source": "https://exame.com/revista-exame/ia-tipo-exportacao/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/tractian"
+  },
+  {
+    "slug": "vallus-grc",
+    "name": "VALLUS.GRC",
+    "category": "Outra",
+    "about": "Plataforma de Governança, Riscos e Compliance de baixo custo (com versão gratuíta para sempre) para startups e empresas reguladas.",
+    "url": "https://vallusgrc.com.br/",
+    "source": "https://vallusgrc.com.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/vallus-grc"
+  },
+  {
     "slug": "cortex",
     "name": "Cortex",
     "category": "Produtividade",
@@ -248,6 +448,16 @@
     "source": "https://www.sambatech.com.br/cortex",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/cortex"
+  },
+  {
+    "slug": "cerebro-do-mentor",
+    "name": "Cérebro do Mentor",
+    "category": "Produtividade",
+    "about": "IA neurossimbólica soberana que organiza o saber do especialista e gera 20 formatos de conteúdo. Em teste cego, 3x mais fiel e 4x menos alucinação que LLMs, a menos de R$ 1 por pergunta independente do tamanho do acervo.",
+    "url": "https://www.cerebrodomentor.com.br/",
+    "source": "https://www.cerebrodomentor.com.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/cerebro-do-mentor"
   },
   {
     "slug": "open-notebook",
@@ -260,6 +470,16 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/open-notebook"
   },
   {
+    "slug": "digai",
+    "name": "DigAI",
+    "category": "Recursos Humanos",
+    "about": "Plataforma que faz entrevistas de triagem com IA, analisa respostas em texto e áudio e organiza os resultados para o recrutador.",
+    "url": "https://digai.ai/",
+    "source": "https://mundorh.com.br/startup-faz-1-milhao-de-entrevistas-com-ia/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/digai"
+  },
+  {
     "slug": "folhai",
     "name": "FolhAI",
     "category": "Recursos Humanos",
@@ -268,6 +488,36 @@
     "source": "https://exame.com/negocios/a-caminho-de-r-1-bilhao-solides-lanca-ferramenta-de-ia-para-entregar-folha-de-pagamento-pronta/",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/folhai"
+  },
+  {
+    "slug": "gupy",
+    "name": "Gupy",
+    "category": "Recursos Humanos",
+    "about": "Plataforma de RH com agentes de IA para recrutamento, admissão, treinamento e desempenho, com contratação pelo WhatsApp.",
+    "url": "https://www.gupy.io/",
+    "source": "https://www.gupy.io/sobre-a-gupy",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/gupy"
+  },
+  {
+    "slug": "tako",
+    "name": "Tako",
+    "category": "Recursos Humanos",
+    "about": "Agentes de IA que assumem rotinas de RH, do recrutamento à folha de pagamento e ao desligamento.",
+    "url": "https://tako.ai/pt/",
+    "source": "https://exame.com/revista-exame/ia-tipo-exportacao/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/tako"
+  },
+  {
+    "slug": "dora-health",
+    "name": "Dora Health",
+    "category": "Saúde",
+    "about": "Transcreve a consulta e organiza o texto em documento clínico, no modelo da especialidade, para revisão do médico.",
+    "url": "https://dorahealth.com.br/",
+    "source": "https://dorahealth.com.br/sobre",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/dora-health"
   },
   {
     "slug": "fatu",
@@ -280,6 +530,26 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/fatu"
   },
   {
+    "slug": "voa-health",
+    "name": "Voa Health",
+    "category": "Saúde",
+    "about": "IA para médicos que transcreve consultas e reúne prontuário, documentos, evidências e agenda no histórico do paciente.",
+    "url": "https://voahealth.com/",
+    "source": "https://voahealth.com/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/voa-health"
+  },
+  {
+    "slug": "idwall",
+    "name": "idwall",
+    "category": "Segurança",
+    "about": "Verifica identidade e documentos com aprendizado de máquina e visão computacional para prevenir fraudes em cadastros.",
+    "url": "https://idwall.co/",
+    "source": "https://forbes.com.br/forbes-tech/2026/01/elite-da-ia-brasileira-veja-as-10-startups-prontas-para-captacoes-de-ate-us-100-milhoes-em-2026",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/idwall"
+  },
+  {
     "slug": "liquid",
     "name": "Liquid Cybersecurity",
     "category": "Segurança",
@@ -288,6 +558,16 @@
     "source": "https://liquidplatform.org/",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/liquid"
+  },
+  {
+    "slug": "noleak-agatha",
+    "name": "Noleak Agatha",
+    "category": "Segurança",
+    "about": "Ajudamos empresas a identificar e prever riscos e ameaças aplicando agentes de IA autônomos nas suas câmeras de segurança existentes",
+    "url": "https://www.noleakdefence.com/",
+    "source": "https://www.noleakdefence.com/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/noleak-agatha"
   },
   {
     "slug": "kodzonia",
@@ -310,6 +590,16 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/mexerica"
   },
   {
+    "slug": "agentshop",
+    "name": "AgentShop",
+    "category": "Vendas",
+    "about": "Agente de IA para marcas de varejo que recomenda produtos, monta o carrinho e atende em canais como WhatsApp e Instagram.",
+    "url": "https://agent.shop/pt",
+    "source": "https://exame.com/negocios/startup-que-fecha-compras-pelo-whatsapp-com-ia-capta-r-12-milhoes-e-mira-os-eua/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/agentshop"
+  },
+  {
     "slug": "caccao",
     "name": "Caccao",
     "category": "Vendas",
@@ -318,5 +608,25 @@
     "source": "https://exame.com/insight/ex-warren-captam-r-3-milhoes-com-domo-vc-para-colocar-ia-na-operacao-de-vendas-de-empresas/p/",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/caccao"
+  },
+  {
+    "slug": "dialogra",
+    "name": "Dialogra",
+    "category": "Vendas",
+    "about": "Agentes de IA para pré-vendas B2B que qualificam contatos e agendam reuniões no WhatsApp, Instagram e e-mail, com supervisão.",
+    "url": "https://www.dialogra.com.br/",
+    "source": "https://www.dialogra.com.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/dialogra"
+  },
+  {
+    "slug": "sdr-agent",
+    "name": "SDR Agent",
+    "category": "Vendas",
+    "about": "Agente de IA que responde contatos, faz acompanhamento e agenda reuniões por WhatsApp, Instagram, e-mail e ligação.",
+    "url": "https://sdragent.com.br/",
+    "source": "https://sdragent.com.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/sdr-agent"
   }
 ]
