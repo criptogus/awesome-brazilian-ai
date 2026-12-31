@@ -160,6 +160,16 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/braia"
   },
   {
+    "slug": "can-ai-help",
+    "name": "Can AI Help",
+    "category": "Atendimento",
+    "about": "O cliente reclama no grupo do WhatsApp e o dono só descobre tarde. O agente lê os grupos escolhidos, avisa da reclamação e mostra quem prometeu, o quê e até quando. Também responde conversas individuais.",
+    "url": "https://canaihelp.ai/pt/",
+    "source": "https://canaihelp.ai/pt/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/can-ai-help"
+  },
+  {
     "slug": "khal",
     "name": "KHAL",
     "category": "Atendimento",
@@ -258,6 +268,16 @@
     "source": "https://ia.jusbrasil.com.br/estudo",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/jus-ia"
+  },
+  {
+    "slug": "jux",
+    "name": "Jux",
+    "category": "Jurídico",
+    "about": "Agente de IA da Aurum integrado ao Astrea para escritórios de advocacia: pesquisa jurisprudência e apoia a criação, edição e revisão de peças jurídicas, com contexto do caso.",
+    "url": "https://www.aurum.com.br/astrea/inteligencia-artificial/",
+    "source": "https://www.aurum.com.br/astrea/inteligencia-artificial/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/jux"
   },
   {
     "slug": "legalnlp",
@@ -360,6 +380,16 @@
     "profile": "https://www.gustavocaetano.com/ia-brasil/ari"
   },
   {
+    "slug": "le-find",
+    "name": "LE.FIND",
+    "category": "Marketing",
+    "about": "Criadores pagam mensalidade para cortar vídeos longos. O LE.FIND faz cortes automáticos, legendas e tela dividida no próprio computador, sem upload e sem mensalidade. Plano gratuito para Windows, Mac e Linux.",
+    "url": "https://lefindapp.com/",
+    "source": "https://lefindapp.com/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/le-find"
+  },
+  {
     "slug": "pilea-compass",
     "name": "Pilea Compass",
     "category": "Marketing",
@@ -398,6 +428,16 @@
     "source": "https://exame.com/revista-exame/ia-tipo-exportacao/",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/tractian"
+  },
+  {
+    "slug": "vallus-grc",
+    "name": "VALLUS.GRC",
+    "category": "Outra",
+    "about": "Plataforma de Governança, Riscos e Compliance de baixo custo (com versão gratuíta para sempre) para startups e empresas reguladas.",
+    "url": "https://vallusgrc.com.br/",
+    "source": "https://vallusgrc.com.br/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/vallus-grc"
   },
   {
     "slug": "cortex",
@@ -518,6 +558,16 @@
     "source": "https://liquidplatform.org/",
     "license": "",
     "profile": "https://www.gustavocaetano.com/ia-brasil/liquid"
+  },
+  {
+    "slug": "noleak-agatha",
+    "name": "Noleak Agatha",
+    "category": "Segurança",
+    "about": "Ajudamos empresas a identificar e prever riscos e ameaças aplicando agentes de IA autônomos nas suas câmeras de segurança existentes",
+    "url": "https://www.noleakdefence.com/",
+    "source": "https://www.noleakdefence.com/",
+    "license": "",
+    "profile": "https://www.gustavocaetano.com/ia-brasil/noleak-agatha"
   },
   {
     "slug": "kodzonia",

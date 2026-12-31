@@ -2,7 +2,7 @@
 
 Um mapa de projetos de inteligência artificial criados no Brasil ou por brasileiros. A lista reúne bibliotecas, modelos, ferramentas e produtos comerciais.
 
-**58 soluções** · **16 categorias** · **10 com licença informada**
+**63 soluções** · **16 categorias** · **10 com licença informada**
 
 [Explorar o IA Brasil](https://www.gustavocaetano.com/ia-brasil) · [Sugerir ou corrigir um projeto](CONTRIBUTING.md) · [Dados em JSON](catalog.json)
 
@@ -56,6 +56,7 @@ Um mapa de projetos de inteligência artificial criados no Brasil ou por brasile
 
 - **[Blip](<https://www.blip.ai/>)** — Plataforma de IA conversacional para atender clientes em canais de mensagem e transferir conversas para uma equipe. [Ficha](https://www.gustavocaetano.com/ia-brasil/blip) · [Fonte](<https://www.blip.ai/quem-somos/>)
 - **[BRaia](<https://braia.ia.br/>)** — Atende clientes no WhatsApp 24h para pequenos negócios: responde dúvidas, envia catálogo, anota pedidos e passa para um humano quando precisa. Roda no servidor do próprio cliente. [Ficha](https://www.gustavocaetano.com/ia-brasil/braia) · [Fonte](<https://braia.ia.br/>)
+- **[Can AI Help](<https://canaihelp.ai/pt/>)** — O cliente reclama no grupo do WhatsApp e o dono só descobre tarde. O agente lê os grupos escolhidos, avisa da reclamação e mostra quem prometeu, o quê e até quando. Também responde conversas individuais. [Ficha](https://www.gustavocaetano.com/ia-brasil/can-ai-help) · [Fonte](<https://canaihelp.ai/pt/>)
 - **[KHAL](<https://khal.ai/pt-br>)** — Plataforma empresarial de experiência do cliente que reúne agentes de IA para automatizar operações de atendimento, vendas e retenção em canais como voz, WhatsApp, e-mail e chat. [Ficha](https://www.gustavocaetano.com/ia-brasil/khal) · [Fonte](<https://khal.ai/pt-br/termos>)
 - **[Zenvia Customer Cloud](<https://zenvia.com/>)** — Reúne canais de comunicação, automação e inteligência artificial para organizar jornadas de atendimento e vendas. [Ficha](https://www.gustavocaetano.com/ia-brasil/zenvia) · [Fonte](<https://zenvia.com/sobre/>)
 
@@ -75,6 +76,7 @@ Um mapa de projetos de inteligência artificial criados no Brasil ou por brasile
 
 - **[Enter](<https://getenter.ai/>)** — Agentes de IA para departamentos jurídicos que cuidam de grandes volumes de processos cíveis e trabalhistas. [Ficha](https://www.gustavocaetano.com/ia-brasil/enter) · [Fonte](<https://getenter.ai/sobre-nos>)
 - **[Jus IA](<https://ia.jusbrasil.com.br/>)** — Assistente para pesquisa jurídica no Brasil. Ajuda a formular consultas e localizar referências para revisão profissional. [Ficha](https://www.gustavocaetano.com/ia-brasil/jus-ia) · [Fonte](<https://ia.jusbrasil.com.br/estudo>)
+- **[Jux](<https://www.aurum.com.br/astrea/inteligencia-artificial/>)** — Agente de IA da Aurum integrado ao Astrea para escritórios de advocacia: pesquisa jurisprudência e apoia a criação, edição e revisão de peças jurídicas, com contexto do caso. [Ficha](https://www.gustavocaetano.com/ia-brasil/jux) · [Fonte](<https://www.aurum.com.br/astrea/inteligencia-artificial/>)
 - **[LegalNLP](<https://github.com/felipemaiapolo/legalnlp>)** — Biblioteca de processamento de linguagem natural com modelos e exemplos voltados a textos jurídicos brasileiros. [Ficha](https://www.gustavocaetano.com/ia-brasil/legalnlp) · [Fonte](<https://github.com/felipemaiapolo/legalnlp#readme>)
 - **[SofIA](<https://neuralmind.ai/sofia>)** — Usa IA para analisar demandas jurídicas e regulatórias, organizar informações e apoiar a elaboração de respostas. [Ficha](https://www.gustavocaetano.com/ia-brasil/sofia) · [Fonte](<https://neuralmind.ai/cases/ans>)
 
@@ -91,6 +93,7 @@ Um mapa de projetos de inteligência artificial criados no Brasil ou por brasile
 
 - **[Aihoo](<https://aihoo.app/>)** — Marcas e e-commerces somem das respostas do ChatGPT, Gemini e Google. O Aihoo mede as menções em IAs, encontra as lacunas e otimiza o site para SEO e GEO, para a marca aparecer em até 24 horas. [Ficha](https://www.gustavocaetano.com/ia-brasil/aihoo-a-melhor-plataforma-de-geo) · [Fonte](<https://aihoo.app/>)
 - **[Ari](<https://ariapp.com.br/>)** — IA brasileira para deixar o Instagram mais forte: legenda, hashtag, ideia de post e análise do perfil, com 1 análise grátis por dia e perguntas anônimas para o Story. Feita para quem posta sozinho, em português simples. [Ficha](https://www.gustavocaetano.com/ia-brasil/ari) · [Fonte](<https://ariapp.com.br/>)
+- **[LE.FIND](<https://lefindapp.com/>)** — Criadores pagam mensalidade para cortar vídeos longos. O LE.FIND faz cortes automáticos, legendas e tela dividida no próprio computador, sem upload e sem mensalidade. Plano gratuito para Windows, Mac e Linux. [Ficha](https://www.gustavocaetano.com/ia-brasil/le-find) · [Fonte](<https://lefindapp.com/>)
 - **[Pilea Compass](<https://www.pilealabs.com/>)** — IA conversacional que analisa dados de campanhas com criadores de conteúdo e sugere ações para marcas que querem aumentar vendas ou melhorar o retorno do investimento. [Ficha](https://www.gustavocaetano.com/ia-brasil/pilea-compass) · [Fonte](<https://youpix.com.br/pilea-labs-lanca-ia-que-sugere-planos-de-acao-pra-marcas-que-vendem-com-creators/>)
 
 ### Outra
@@ -98,6 +101,7 @@ Um mapa de projetos de inteligência artificial criados no Brasil ou por brasile
 - **[Consultaria](<https://consultaria.com.br/>)** — A partir da integração (conexão) da fonte de dados da empresa, a IA responde às perguntas feitas pelo usuàrio,sempre apresentando diagnóstico e plano de ação, como um verdadeiro consultor ou gestor experiente. [Ficha](https://www.gustavocaetano.com/ia-brasil/consultaria) · [Fonte](<https://consultaria.com.br/>)
 - **[Logcomex](<https://logcomex.com/>)** — Agentes de IA com dados de comércio exterior para prospecção, compras, mercado e logística. [Ficha](https://www.gustavocaetano.com/ia-brasil/logcomex) · [Fonte](<https://logcomex.com/sobre>)
 - **[Tractian](<https://tractian.com/>)** — Combina sensores e IA para prever falhas em máquinas industriais e reduzir paradas não planejadas. [Ficha](https://www.gustavocaetano.com/ia-brasil/tractian) · [Fonte](<https://exame.com/revista-exame/ia-tipo-exportacao/>)
+- **[VALLUS.GRC](<https://vallusgrc.com.br/>)** — Plataforma de Governança, Riscos e Compliance de baixo custo (com versão gratuíta para sempre) para startups e empresas reguladas. [Ficha](https://www.gustavocaetano.com/ia-brasil/vallus-grc) · [Fonte](<https://vallusgrc.com.br/>)
 
 ### Produtividade
 
@@ -122,6 +126,7 @@ Um mapa de projetos de inteligência artificial criados no Brasil ou por brasile
 
 - **[idwall](<https://idwall.co/>)** — Verifica identidade e documentos com aprendizado de máquina e visão computacional para prevenir fraudes em cadastros. [Ficha](https://www.gustavocaetano.com/ia-brasil/idwall) · [Fonte](<https://forbes.com.br/forbes-tech/2026/01/elite-da-ia-brasileira-veja-as-10-startups-prontas-para-captacoes-de-ate-us-100-milhoes-em-2026>)
 - **[Liquid Cybersecurity](<https://liquidplatform.org/>)** — Revisões de segurança com IA para aplicativos, código e agentes. O relatório organiza os pontos que exigem atenção e sugere prioridades para a equipe. [Ficha](https://www.gustavocaetano.com/ia-brasil/liquid) · [Fonte](<https://liquidplatform.org/>)
+- **[Noleak Agatha](<https://www.noleakdefence.com/>)** — Ajudamos empresas a identificar e prever riscos e ameaças aplicando agentes de IA autônomos nas suas câmeras de segurança existentes [Ficha](https://www.gustavocaetano.com/ia-brasil/noleak-agatha) · [Fonte](<https://www.noleakdefence.com/>)
 
 ### Tecnologia
 
